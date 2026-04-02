@@ -1,0 +1,83 @@
+D:\WCF\GKSService\GKSService\bin\GKSService.dll.config
+D:\WCF\GKSService\GKSService\bin\GKSService.dll
+D:\WCF\GKSService\GKSService\bin\GKSService.pdb
+D:\WCF\GKSService\GKSService\obj\Release\GKSService.dll
+D:\WCF\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\Chandan\GKSService\GKSService\bin\GKSService.dll.config
+D:\Chandan\GKSService\GKSService\bin\GKSService.dll
+D:\Chandan\GKSService\GKSService\bin\GKSService.pdb
+D:\Chandan\GKSService\GKSService\obj\Release\GKSService.dll
+D:\Chandan\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\Chandan\GKSService\GKSService\bin\ServiceLibrary.dll
+D:\Chandan\GKSService\GKSService\bin\ServiceLibrary.pdb
+D:\Chandan\GKSService\GKSService\bin\GKSEncryptDecrypt.dll
+D:\Chandan\GKSService\GKSService\bin\GKSEncryptDecrypt.pdb
+D:\Chandan\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\Chandan\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\Chandan\GKSService\GKSService\obj\Release\GKSService.csprojResolveAssemblyReference.cache
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\GKSService.dll.config
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\GKSService.dll
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\GKSService.pdb
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\GKSEncryptDecrypt.dll
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\ServiceLibrary.dll
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\GKSEncryptDecrypt.pdb
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\bin\ServiceLibrary.pdb
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\obj\Release\GKSService.dll
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\Chandan\Web Service BackUp Dont Delete By Saravanan\GKSService\GKSService\obj\Release\GKSService.csprojResolveAssemblyReference.cache
+D:\ftp\Source\GKSService\GKSService\bin\GKSService.dll.config
+D:\ftp\Source\GKSService\GKSService\bin\GKSService.dll
+D:\ftp\Source\GKSService\GKSService\bin\GKSService.pdb
+D:\ftp\Source\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\ftp\Source\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\ftp\Source\GKSService\GKSService\obj\Release\GKSService.dll
+D:\ftp\Source\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\ftp\Source\GKSService\GKSService\obj\Release\GKSService.csprojResolveAssemblyReference.cache
+D:\SriramG\GKSService\GKSService\bin\GKSService.dll
+D:\SriramG\GKSService\GKSService\bin\GKSService.pdb
+D:\SriramG\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\SriramG\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\SriramG\GKSService\GKSService\obj\Release\GKSService.dll
+D:\SriramG\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\ftp\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.dll.config
+D:\ftp\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.dll
+D:\ftp\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.pdb
+D:\ftp\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\ftp\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\ftp\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.dll
+D:\ftp\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.dll.config
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.dll
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.pdb
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKBS.ServiceLibrary.dll
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKBS.ServiceLibrary.pdb
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.dll
+D:\Drive E\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\Drive E\Web_Projects\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.dll.config
+D:\Drive E\Web_Projects\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.dll
+D:\Drive E\Web_Projects\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.pdb
+D:\Drive E\Web_Projects\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\Drive E\Web_Projects\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\Drive E\Web_Projects\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.dll
+D:\Drive E\Web_Projects\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\Drive E\Web_Projects\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.csprojResolveAssemblyReference.cache
+I:\15.10.2020\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.dll.config
+I:\15.10.2020\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.dll
+I:\15.10.2020\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\GKSService.pdb
+I:\15.10.2020\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\BCrypt.Net.dll
+I:\15.10.2020\Updated_GKSService_06.06.2017\GKSService\GKSService\bin\BCrypt.Net.xml
+I:\15.10.2020\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.csprojResolveAssemblyReference.cache
+I:\15.10.2020\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.dll
+I:\15.10.2020\Updated_GKSService_06.06.2017\GKSService\GKSService\obj\Release\GKSService.pdb
+D:\Shine\GKSService\GKSService\bin\GKSService.dll.config
+D:\Shine\GKSService\GKSService\bin\GKSService.dll
+D:\Shine\GKSService\GKSService\bin\GKSService.pdb
+D:\Shine\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\Shine\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\Shine\GKSService\GKSService\obj\Release\GKSService.csprojResolveAssemblyReference.cache
+D:\Shine\GKSService\GKSService\obj\Release\GKSService.dll
+D:\Shine\GKSService\GKSService\obj\Release\GKSService.pdb

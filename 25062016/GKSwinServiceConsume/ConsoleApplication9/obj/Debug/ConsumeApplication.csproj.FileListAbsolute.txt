@@ -1,0 +1,18 @@
+C:\Users\GKS_001\Documents\Visual Studio 2012\Projects\ConsoleApplication9\ConsoleApplication9\bin\Debug\ConsoleApplication9.exe.config
+C:\Users\GKS_001\Documents\Visual Studio 2012\Projects\ConsoleApplication9\ConsoleApplication9\bin\Debug\ConsoleApplication9.exe
+C:\Users\GKS_001\Documents\Visual Studio 2012\Projects\ConsoleApplication9\ConsoleApplication9\bin\Debug\ConsoleApplication9.pdb
+C:\Users\GKS_001\Documents\Visual Studio 2012\Projects\ConsoleApplication9\ConsoleApplication9\obj\Debug\ConsoleApplication9.exe
+C:\Users\GKS_001\Documents\Visual Studio 2012\Projects\ConsoleApplication9\ConsoleApplication9\obj\Debug\ConsoleApplication9.pdb
+C:\Users\GKS_001\Desktop\GKSwinServiceConsume\ConsoleApplication9\bin\Debug\GKSwinserviceConsume.exe.config
+C:\Users\GKS_001\Desktop\GKSwinServiceConsume\ConsoleApplication9\bin\Debug\GKSwinserviceConsume.exe
+C:\Users\GKS_001\Desktop\GKSwinServiceConsume\ConsoleApplication9\bin\Debug\GKSwinserviceConsume.pdb
+C:\Users\GKS_001\Desktop\GKSwinServiceConsume\ConsoleApplication9\obj\Debug\GKSwinserviceConsume.exe
+C:\Users\GKS_001\Desktop\GKSwinServiceConsume\ConsoleApplication9\obj\Debug\GKSwinserviceConsume.pdb
+D:\Shine Very Important\Service\25062016\GKSwinServiceConsume\ConsoleApplication9\bin\Debug\GKSwinserviceConsume.exe.config
+D:\Shine Very Important\Service\25062016\GKSwinServiceConsume\ConsoleApplication9\obj\Debug\GKSwinserviceConsume.exe
+D:\Shine Very Important\Service\25062016\GKSwinServiceConsume\ConsoleApplication9\obj\Debug\GKSwinserviceConsume.pdb
+D:\Shine Very Important\Service\25062016\GKSwinServiceConsume\ConsoleApplication9\bin\Debug\GKSwinserviceConsume.exe
+D:\Shine Very Important\Service\25062016\GKSwinServiceConsume\ConsoleApplication9\bin\Debug\GKSwinserviceConsume.pdb
+D:\Shine Very Important\Service\25062016\GKSwinServiceConsume\ConsoleApplication9\obj\Debug\GKSwinserviceConsume.Properties.Resources.resources
+D:\Shine Very Important\Service\25062016\GKSwinServiceConsume\ConsoleApplication9\obj\Debug\ConsumeApplication.csproj.GenerateResource.Cache
+D:\Shine Very Important\Service\25062016\GKSwinServiceConsume\ConsoleApplication9\obj\Debug\ConsumeApplication.csprojResolveAssemblyReference.cache

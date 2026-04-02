@@ -1,0 +1,17 @@
+D:\Shine_GKBS\Shine_GKBS\bin\Service\Service\bin\x86\Debug\Service.dll.config
+D:\Shine_GKBS\Shine_GKBS\bin\Service\Service\bin\x86\Debug\Service.dll
+D:\Shine_GKBS\Shine_GKBS\bin\Service\Service\bin\x86\Debug\Service.pdb
+D:\Shine_GKBS\Shine_GKBS\bin\Service\Service\bin\x86\Debug\GKSEncryptDecrypt.dll
+D:\Shine_GKBS\Shine_GKBS\bin\Service\Service\bin\x86\Debug\GKSEncryptDecrypt.pdb
+D:\Shine_GKBS\Shine_GKBS\bin\Service\Service\obj\x86\Debug\Service.dll
+D:\Shine_GKBS\Shine_GKBS\bin\Service\Service\obj\x86\Debug\Service.pdb
+C:\Users\GKS_001\Desktop\Service\Service\bin\x86\Debug\Service.dll.config
+C:\Users\GKS_001\Desktop\Service\Service\bin\x86\Debug\Service.dll
+C:\Users\GKS_001\Desktop\Service\Service\bin\x86\Debug\Service.pdb
+C:\Users\GKS_001\Desktop\Service\Service\obj\x86\Debug\Service.dll
+C:\Users\GKS_001\Desktop\Service\Service\obj\x86\Debug\Service.pdb
+D:\Shine Very Important\Service\25062016\Service\Service\bin\x86\Debug\Service.dll.config
+D:\Shine Very Important\Service\25062016\Service\Service\bin\x86\Debug\Service.dll
+D:\Shine Very Important\Service\25062016\Service\Service\bin\x86\Debug\Service.pdb
+D:\Shine Very Important\Service\25062016\Service\Service\obj\x86\Debug\Service.dll
+D:\Shine Very Important\Service\25062016\Service\Service\obj\x86\Debug\Service.pdb

@@ -1,0 +1,9 @@
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe.config
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\ConsoleApplication1.pdb
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\Service.dll
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\GKSEncryptDecrypt.dll
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\Service.pdb
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\obj\Debug\ConsoleApplication1.csprojResolveAssemblyReference.cache
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\obj\Debug\ConsoleApplication1.exe
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\obj\Debug\ConsoleApplication1.pdb

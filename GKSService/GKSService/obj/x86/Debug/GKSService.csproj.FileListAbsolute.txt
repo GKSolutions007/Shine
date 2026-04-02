@@ -1,0 +1,17 @@
+D:\Chandan\GKSService\GKSService\bin\GKSService.dll.config
+D:\Chandan\GKSService\GKSService\bin\GKSService.dll
+D:\Chandan\GKSService\GKSService\bin\GKSService.pdb
+D:\Chandan\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\Chandan\GKSService\GKSService\bin\GKSEncryptDecrypt.dll
+D:\Chandan\GKSService\GKSService\bin\ServiceLibrary.dll
+D:\Chandan\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\Chandan\GKSService\GKSService\bin\GKSEncryptDecrypt.pdb
+D:\Chandan\GKSService\GKSService\bin\ServiceLibrary.pdb
+D:\Chandan\GKSService\GKSService\obj\x86\Debug\GKSService.dll
+D:\Chandan\GKSService\GKSService\obj\x86\Debug\GKSService.pdb
+D:\SriramG\GKSService\GKSService\bin\GKSService.dll
+D:\SriramG\GKSService\GKSService\bin\GKSService.pdb
+D:\SriramG\GKSService\GKSService\bin\BCrypt.Net.dll
+D:\SriramG\GKSService\GKSService\bin\BCrypt.Net.xml
+D:\SriramG\GKSService\GKSService\obj\x86\Debug\GKSService.dll
+D:\SriramG\GKSService\GKSService\obj\x86\Debug\GKSService.pdb

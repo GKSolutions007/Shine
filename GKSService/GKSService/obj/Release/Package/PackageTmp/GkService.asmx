@@ -1,0 +1,1 @@
+﻿<%@ WebService Language="C#" CodeBehind="GkService.asmx.cs" Class="GKSService.GkService" %>

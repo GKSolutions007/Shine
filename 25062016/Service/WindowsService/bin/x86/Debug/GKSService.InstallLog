@@ -1,0 +1,235 @@
+﻿Installing assembly 'D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service GKSService...
+Service GKSService has been successfully installed.
+Creating EventLog source GKSService in log Application...
+Committing assembly 'D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Uninstalling assembly 'D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source GKSService.
+Service GKSService is being removed from the system...
+Service GKSService was successfully removed from the system.
+Installing assembly 'D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service GKSService...
+Service GKSService has been successfully installed.
+Creating EventLog source GKSService in log Application...
+Committing assembly 'D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Uninstalling assembly 'D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source GKSService.
+Service GKSService is being removed from the system...
+Service GKSService was successfully removed from the system.
+Installing assembly 'D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service GKSService...
+Service GKSService has been successfully installed.
+Creating EventLog source GKSService in log Application...
+Committing assembly 'D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service TamilService...
+Service TamilService has been successfully installed.
+Creating EventLog source TamilService in log Application...
+Committing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source TamilService.
+Service TamilService is being removed from the system...
+Service TamilService was successfully removed from the system.
+Installing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service TamilService...
+Service TamilService has been successfully installed.
+Creating EventLog source TamilService in log Application...
+Committing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source TamilService.
+Service TamilService is being removed from the system...
+Service TamilService was successfully removed from the system.
+Installing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service TamilService...
+Service TamilService has been successfully installed.
+Creating EventLog source TamilService in log Application...
+Committing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source TamilService.
+Service TamilService is being removed from the system...
+Service TamilService was successfully removed from the system.
+Installing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service TamilService...
+Creating EventLog source TamilService in log Application...
+Rolling back assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Restoring event log to previous state for source TamilService.
+Uninstalling assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source TamilService.
+Warning: The source TamilService is not registered on the local machine.
+Service TamilService is being removed from the system...
+Service TamilService was successfully removed from the system.
+Uninstalling assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source TamilService.
+Warning: The source TamilService is not registered on the local machine.
+Service TamilService is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: The specified service does not exist as an installed service
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Installing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service TamilService...
+Service TamilService has been successfully installed.
+Creating EventLog source TamilService in log Application...
+Committing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source TamilService.
+Service TamilService is being removed from the system...
+Service TamilService was successfully removed from the system.
+Installing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service TamilService...
+Service TamilService has been successfully installed.
+Creating EventLog source TamilService in log Application...
+Committing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source TamilService.
+Service TamilService is being removed from the system...
+Service TamilService was successfully removed from the system.
+Installing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Installing service TamilService...
+Service TamilService has been successfully installed.
+Creating EventLog source TamilService in log Application...
+Committing assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.InstallLog
+   assemblypath = C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+Removing EventLog source TamilService.
+Service TamilService is being removed from the system...
+Service TamilService was successfully removed from the system.
+Attempt to stop service TamilService.

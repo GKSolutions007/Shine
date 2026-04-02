@@ -1,0 +1,24 @@
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe.config
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\ConsoleApplication1.pdb
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\Service.dll
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\GKSEncryptDecrypt.dll
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\bin\Debug\Service.pdb
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\obj\Debug\Self Hosting.csprojResolveAssemblyReference.cache
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\obj\Debug\ConsoleApplication1.exe
+C:\Users\GKS_001\Desktop\Service\ConsoleApplication1\obj\Debug\ConsoleApplication1.pdb
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\bin\Debug\SelfHosting.exe.config
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\bin\Debug\SelfHosting.exe
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\bin\Debug\SelfHosting.pdb
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\bin\Debug\Service.dll
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\bin\Debug\GKSEncryptDecrypt.dll
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\bin\Debug\Service.pdb
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\obj\Debug\Self Hosting.csprojResolveAssemblyReference.cache
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\obj\Debug\SelfHosting.exe
+D:\Shine Very Important\Service\25062016\Service\ConsoleApplication1\obj\Debug\SelfHosting.pdb
+\\Gks006\e\service important\Service\25062016\Service\ConsoleApplication1\bin\Debug\SelfHosting.exe.config
+\\Gks006\e\service important\Service\25062016\Service\ConsoleApplication1\obj\Debug\SelfHosting.exe
+\\Gks006\e\service important\Service\25062016\Service\ConsoleApplication1\obj\Debug\SelfHosting.pdb
+D:\Shine\25062016\Service\ConsoleApplication1\bin\Debug\SelfHosting.exe.config
+D:\Shine\25062016\Service\ConsoleApplication1\obj\Debug\SelfHosting.exe
+D:\Shine\25062016\Service\ConsoleApplication1\obj\Debug\SelfHosting.pdb

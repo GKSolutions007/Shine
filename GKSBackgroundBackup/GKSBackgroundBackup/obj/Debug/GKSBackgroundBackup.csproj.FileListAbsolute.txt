@@ -1,0 +1,23 @@
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\GKSBackgroundBackup.exe.config
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\GKSBackgroundBackup.exe
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\GKSBackgroundBackup.pdb
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.exe
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.pdb
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\DotNetZip.dll
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\DotNetZip.pdb
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\DotNetZip.xml
+D:\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.csprojResolveAssemblyReference.cache
+H:\07.09.2022\Drive D\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\GKSBackgroundBackup.exe.config
+H:\07.09.2022\Drive D\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.exe
+H:\07.09.2022\Drive D\VS Projects\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.pdb
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\GKSBackgroundBackup.exe.config
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.exe
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.pdb
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\GKSBackgroundBackup.exe
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\GKSBackgroundBackup.pdb
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\DotNetZip.dll
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\DotNetZip.pdb
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\bin\Debug\DotNetZip.xml
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.csproj.AssemblyReference.cache
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackgroundBackup.csproj.CoreCompileInputs.cache
+D:\Shine\GKSBackgroundBackup\GKSBackgroundBackup\obj\Debug\GKSBackg.E43F7303.Up2Date

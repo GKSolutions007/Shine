@@ -1,0 +1,34 @@
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe.config
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.exe
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSService.pdb
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\Service.dll
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSEncryptDecrypt.dll
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\Service.pdb
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\bin\x86\Debug\GKSEncryptDecrypt.pdb
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\obj\x86\Debug\WindowsService.csprojResolveAssemblyReference.cache
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\obj\x86\Debug\WindowsService.ProjectInstaller.resources
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\obj\x86\Debug\WindowsService.csproj.GenerateResource.Cache
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\obj\x86\Debug\GKSService.exe
+D:\Shine_GKBS\Shine_GKBS\bin\Service\WindowsService\obj\x86\Debug\GKSService.pdb
+C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe.config
+C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.exe
+C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSService.pdb
+C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\Service.dll
+C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\GKSEncryptDecrypt.dll
+C:\Users\GKS_001\Desktop\Service\WindowsService\bin\x86\Debug\Service.pdb
+C:\Users\GKS_001\Desktop\Service\WindowsService\obj\x86\Debug\WindowsService.csprojResolveAssemblyReference.cache
+C:\Users\GKS_001\Desktop\Service\WindowsService\obj\x86\Debug\WindowsService.ProjectInstaller.resources
+C:\Users\GKS_001\Desktop\Service\WindowsService\obj\x86\Debug\WindowsService.csproj.GenerateResource.Cache
+C:\Users\GKS_001\Desktop\Service\WindowsService\obj\x86\Debug\GKSService.exe
+C:\Users\GKS_001\Desktop\Service\WindowsService\obj\x86\Debug\GKSService.pdb
+D:\Shine Very Important\Service\25062016\Service\WindowsService\bin\x86\Debug\GKSService.exe.config
+D:\Shine Very Important\Service\25062016\Service\WindowsService\bin\x86\Debug\GKSService.exe
+D:\Shine Very Important\Service\25062016\Service\WindowsService\bin\x86\Debug\GKSService.pdb
+D:\Shine Very Important\Service\25062016\Service\WindowsService\bin\x86\Debug\Service.dll
+D:\Shine Very Important\Service\25062016\Service\WindowsService\bin\x86\Debug\GKSEncryptDecrypt.dll
+D:\Shine Very Important\Service\25062016\Service\WindowsService\bin\x86\Debug\Service.pdb
+D:\Shine Very Important\Service\25062016\Service\WindowsService\obj\x86\Debug\WindowsService.csprojResolveAssemblyReference.cache
+D:\Shine Very Important\Service\25062016\Service\WindowsService\obj\x86\Debug\WindowsService.ProjectInstaller.resources
+D:\Shine Very Important\Service\25062016\Service\WindowsService\obj\x86\Debug\WindowsService.csproj.GenerateResource.Cache
+D:\Shine Very Important\Service\25062016\Service\WindowsService\obj\x86\Debug\GKSService.exe
+D:\Shine Very Important\Service\25062016\Service\WindowsService\obj\x86\Debug\GKSService.pdb
